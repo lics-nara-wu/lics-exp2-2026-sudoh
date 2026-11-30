@@ -11,7 +11,7 @@
 export EXPDIR=${HOME}/exp2_2026_nlp
 
 ### 教員が用意したデータの場所
-export SHAREDIR=/export/home/ics/sudoh/Project/Exp2/2024
+export SHAREDIR=/export/unix-files/sudoh/Project/Exp2/2026
 export DATADIR=${SHAREDIR}/data
 export WRIME_V2=${SHAREDIR}/wrime/wrime-ver2.tsv
 export WORDSEG_DICT=${DATADIR}/unidic.pkl
