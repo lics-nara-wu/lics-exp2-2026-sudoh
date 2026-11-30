@@ -60,17 +60,19 @@ source ~/exp2_2026_nlp/env.sh
 (.venv) sudoh@gpc1x70:~/exp2_2026_nlp$
 ```
 
-### 1.5 ライブラリをインストールする
+### 1.6 ライブラリをインストールする
 
 ```
 pip install -r ~/exp2_2026_nlp/lics-exp2-2026-sudoh/requirements.txt
 ```
 
-次のように表示されればインストールは成功です。
+を実行して必要なライブラリをインストールし、その後以下のコマンドを実行します。
 
 ```
 python3 -c "import sklearn, MeCab; print('OK', sklearn.__version__)"
 ```
+
+次のように表示されればインストールは成功です。
 
 ```
 OK 1.x.x
