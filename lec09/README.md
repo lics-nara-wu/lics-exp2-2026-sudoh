@@ -127,6 +127,8 @@ Success! /home/.../exp2_2026_nlp/data/wrime_v2_sentiment.tok.json に保存し�
 head -c 300 ${EXPDIR}/data/wrime_v2_sentiment.tok.json
 ```
 
+実行結果は以下のようになるはずです。
+
 ```
 {"train": [{"Sentence": "ぼけっと し て たら こんな 時間 。 チャリ ある から 食べ に で たい の に …", "Writer_Sentiment": 0}, ...
 ```
@@ -146,6 +148,8 @@ python3 extract_wrime_v2_data.py ${EXPDIR}/data/wrime_v2_sentiment.json
 ```
 python3 show_bow.py
 ```
+
+実行結果は以下のようになるはずです。
 
 ```
 語彙（10語、この順番でベクトルの次元に対応する）:
@@ -206,6 +210,7 @@ OK: polarity3(2) => 1
 ```
 python3 wrime2-classify-train.py -m wrime2.model ${EXPDIR}/data/wrime_v2_sentiment.tok.json
 ```
+実行結果は以下のようになるはずです。
 
 ```
 INFO: 学習データ 30000 文を読み込みました
@@ -228,6 +233,8 @@ python3 wrime2-classify-predict.py -m wrime2.model -s dev ${EXPDIR}/data/wrime_v
 head -n 3 dev.pred
 ```
 
+実行結果は以下のようになるはずです。
+
 ```
 -1
 0
@@ -243,6 +250,8 @@ head -n 3 dev.pred
 ```
 python3 wrime2-classify-evaluate.py -s dev ${EXPDIR}/data/wrime_v2_sentiment.tok.json dev.pred
 ```
+
+実行結果は以下のようになるはずです。
 
 ```
 === dev の評価結果 (2500 文) ===
