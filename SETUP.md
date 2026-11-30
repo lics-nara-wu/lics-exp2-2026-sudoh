@@ -72,10 +72,10 @@ pip install -r ~/exp2_2026_nlp/lics-exp2-2026-sudoh/requirements.txt
 python3 -c "import sklearn, MeCab; print('OK', sklearn.__version__)"
 ```
 
-次のように表示されればインストールは成功です。
+次のように表示されればインストールは成功です（バージョン番号は違う可能性あり）。
 
 ```
-OK 1.x.x
+OK 1.9.1
 ```
 
 > [!WARNING]
