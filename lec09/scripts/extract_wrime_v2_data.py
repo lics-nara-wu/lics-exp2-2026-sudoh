@@ -22,7 +22,7 @@ from argparse import ArgumentParser
 
 ### WRIME ver.2 データの置き場所
 ### 環境変数 WRIME_V2 が設定されていればそれを使い、なければ以下のパスを使う
-DEFAULT_WRIME_V2 = os.environ.get("WRIME_V2", "/export/home/ics/sudoh/Project/Exp2/2024/wrime/wrime-ver2.tsv")
+DEFAULT_WRIME_V2 = os.environ.get("WRIME_V2", "/export/unix-files/sudoh/Project/Exp2/2026/wrime/wrime-ver2.tsv")
 
 parser = ArgumentParser(description="WRIME ver.2 から文と感情極性を取り出してJSONで保存する")
 parser.add_argument("-f", "--force", action="store_true", help="出力ファイルが既にあっても上書きする")

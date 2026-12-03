@@ -12,7 +12,7 @@
 source ~/exp2_2026_nlp/env.sh
 ```
 
-それでも出る場合は、ライブラリがインストールされていません。[SETUP.md](SETUP.md) の 1.5 を行ってください。
+それでも出る場合は、ライブラリがインストールされていません。[SETUP.md](SETUP.md) の 1.6 を行ってください。
 
 ### `ModuleNotFoundError: No module named 'mylib_wrime2'`（`mylib_wordseg` なども同じ）
 

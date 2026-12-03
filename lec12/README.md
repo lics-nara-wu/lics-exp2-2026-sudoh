@@ -97,7 +97,7 @@ import regex as re
 import os
 import pickle
 
-with open(os.environ.get("WORDSEG_DICT", "/export/home/ics/sudoh/Project/Exp2/2024/data/unidic.pkl"), 'rb') as rh:
+with open(os.environ.get("WORDSEG_DICT", "/export/unix-files/sudoh/Project/Exp2/2026/data/unidic.pkl"), 'rb') as rh:
     DICT = pickle.load(rh)
 ```
 
@@ -155,6 +155,8 @@ python3 wordseg-evaluate.py -r ${DATADIR}/jawiki-20241201-pages-test.ja.tok.labe
 | wordseg.model | 第11回のもの | | |
 | wordseg2a.model | ＋組み合わせ特徴量 | | |
 | wordseg2.model | ＋辞書特徴量 | | |
+
+境界F値・単語F値は、評価プログラムの出力の「(2) 境界の適合率/再現率/F値」「(3) 単語の適合率/再現率/F値」の3つ目の値です。`report.txt` には、第9回と同じように1行に1つのモデルを書き、項目の間を空白で区切ってください（[第9回の「report.txt への表の書き方」](../lec09/README.md#10-c-を変えて比べる過学習)を参照）。
 
 > [!TIP]
 > 時間があれば、学習データを `jawiki-20241201-pages-train-small` に変えて学習してみましょう。学習データの量で性能はどう変わるでしょうか（学習には時間とメモリが必要です）。
