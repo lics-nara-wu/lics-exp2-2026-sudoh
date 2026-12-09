@@ -66,7 +66,18 @@ source ~/exp2_2026_nlp/env.sh
 pip install -r ~/exp2_2026_nlp/lics-exp2-2026-sudoh/requirements.txt
 ```
 
-を実行して必要なライブラリをインストールし、その後以下のコマンドを実行します。
+を実行して必要なライブラリをインストールします。
+
+> [!WARNING]
+> ここでエラーが出てライブラリのインストールができない場合には一度仮想環境を作り直すと復活するようです。
+> ```
+> deactivate
+> rm -rf ~/exp2_2026_nlp/.venv
+> python3 -m venv .venv
+> ```
+> を実行して仮想環境を再構築し、その後1.4からやり直してください。
+
+その後以下のコマンドを実行します。
 
 ```
 python3 -c "import sklearn, MeCab; print('OK', sklearn.__version__)"
